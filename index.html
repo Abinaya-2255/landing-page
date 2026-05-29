@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luna Flow — Find Your Rhythm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Hero: full 1280px artboard width (Figma y:0–850) -->
+  <header class="hero" id="top">
+    <div class="hero__shell">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#classes" class="nav__link">CLASSES</a>
+        <a href="#programs" class="nav__link">PROGRAMS</a>
+        <a href="#top" class="nav__logo">LUNA&nbsp;FLOW</a>
+        <a href="#about" class="nav__link">ABOUT</a>
+        <a href="#contact" class="nav__link">CONTACT</a>
+      </nav>
+
+      <div class="hero__visual">
+        <img src="images/hero-bg-42228c.png" alt="" class="hero__bg" width="1280" height="651" />
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__content">
+        <h1 class="hero__title">FIND YOUR RYTHM</h1>
+        <p class="hero__subtitle">
+          A high-fidelity movement studio engineered for the modern practitioner, combining minimalist architectural design with data-driven practice to optimize structural alignment and neural recovery in a space of absolute clarity
+        </p>
+        <a href="#classes" class="btn btn--outline-hero">BOOK A CLASS</a>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__wrapper">
+          <div class="ticker__track">
+            <span>MEDITATION</span><span>YIN</span><span>ALIGNMENT</span><span>FLOW STATE</span><span>BREATHWORK</span>
+            <span>MEDITATION</span><span>YIN</span><span>ALIGNMENT</span><span>FLOW STATE</span><span>BREATHWORK</span>
+          </div>
+          <div class="ticker__track" aria-hidden="true">
+            <span>MEDITATION</span><span>YIN</span><span>ALIGNMENT</span><span>FLOW STATE</span><span>BREATHWORK</span>
+            <span>MEDITATION</span><span>YIN</span><span>ALIGNMENT</span><span>FLOW STATE</span><span>BREATHWORK</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page">
+    <!-- Precision-Engineered Practices -->
+    <section class="section section--practices" id="about">
+      <div class="practices">
+        <img src="images/precision-practices.png" alt="Movement practice session" class="practices__image" width="450" height="500" />
+        <div class="practices__content">
+          <h2 class="section__title section__title--brown section__title--spaced">Precision-Engineered Practices</h2>
+          <p class="practices__text">
+            Our biometric algorithm analyzes your real-time workload to curate the perfect session. If you're exiting a high-pressure deep-work sprint, Luna Flow prioritizes neural down-regulation to decompress your nervous system and clear mental fatigue instantly
+          </p>
+          <a href="#programs" class="btn btn--brown">JOIN US</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calibrate / View Programs (Figma: Rectangle 5, y:1550, h:708) -->
+    <section class="section section--calibrate" id="programs">
+      <div class="calibrate__panel">
+        <div class="calibrate__inner">
+          <div class="calibrate__content">
+            <h2 class="section__title section__title--cream">Calibrate Your Physical Frame</h2>
+            <p class="calibrate__text">
+              Protect your longevity before the first line of code is written. When starting your day, the system focuses on structural activation—priming your postural muscles and posterior chain to ensure a healthy, supported seated baseline for hours of focused output
+            </p>
+            <a href="#classes" class="btn btn--cream">VIEW PROGRAMS</a>
+          </div>
+          <div class="calibrate__media">
+            <img src="images/calibrate-frame-1d8d16.png" alt="Structural alignment practice" class="calibrate__image" width="450" height="500" />
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Explore Our Flows (Figma: Group 38191 @ y:2258 + gallery @ y:2496 + arrows @ y:2986) -->
+    <section class="section section--flows" id="classes">
+      <div class="flows__stage">
+        <div class="flows__waves" aria-hidden="true">
+          <img src="images/wave-decoration.svg" alt="" class="flows__waves-img" width="1868" height="879" />
+        </div>
+
+        <div class="flows__inner">
+          <h2 class="section__title section__title--brown section__title--caps flows__heading">Explore Our Flows</h2>
+
+          <div class="flows__gallery-block">
+            <div class="flows__gallery-wrap">
+              <div class="flows__gallery" id="flows-gallery" tabindex="0">
+                <img src="images/flow-1.png" alt="Flow class 1" class="flows__card" width="310" height="390" />
+                <img src="images/flow-2.png" alt="Flow class 2" class="flows__card" width="310" height="390" />
+                <img src="images/flow-3.png" alt="Flow class 3" class="flows__card" width="310" height="390" />
+                <img src="images/flow-4-22b718.png" alt="Flow class 4" class="flows__card" width="310" height="390" />
+                <img src="images/flow-5-24b96d.png" alt="Flow class 5" class="flows__card" width="310" height="390" />
+                <img src="images/flow-6-4ea357.png" alt="Flow class 6" class="flows__card" width="310" height="390" />
+                <img src="images/flow-7-4cdbba.png" alt="Flow class 7" class="flows__card" width="310" height="390" />
+                <img src="images/flow-8-52cba7.png" alt="Flow class 8" class="flows__card" width="310" height="390" />
+              </div>
+            </div>
+
+            <div class="flows__nav" role="group" aria-label="Flows gallery navigation">
+              <button type="button" class="flows__nav-btn flows__nav-btn--prev" aria-label="Previous flows">
+                <img src="images/carousel-arrow-prev.svg" alt="" width="60" height="60" />
+              </button>
+              <button type="button" class="flows__nav-btn flows__nav-btn--next" aria-label="Next flows">
+                <img src="images/carousel-arrow-next.svg" alt="" width="60" height="60" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials (Figma: Component 7, auto-scroll) -->
+    <section class="section section--testimonials" aria-label="Testimonials">
+      <div class="testimonials__panel">
+        <h2 class="section__title section__title--white section__title--caps testimonials__heading">Testimonials</h2>
+        <div class="testimonials__viewport" id="testimonials-viewport">
+          <div class="testimonials__track" id="testimonials-track">
+            <div class="testimonials__group" id="testimonials-group-a">
+              <article class="testimonial-card">
+                <p class="testimonial-card__quote">"I appreciate the logic behind the Luna Flow sequences. It's not just random movement; it's an engineered approach to mobility. Since starting, my recovery metrics (HRV) have improved by 15%, and my running form feels significantly more fluid. It's rare to find a program that balances technical precision with genuine relaxation"</p>
+                <footer class="testimonial-card__footer">
+                  <img src="images/avatar-julian.png" alt="" class="testimonial-card__avatar" width="100" height="100" />
+                  <div class="testimonial-card__meta">
+                    <p class="testimonial-card__name">Julian Chen</p>
+                    <p class="testimonial-card__location">Berlin, Germany ( Centered)</p>
+                    <img src="images/stars.svg" alt="5 stars" class="testimonial-card__stars" width="121" height="19" />
+                  </div>
+                </footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="testimonial-card__quote">"As a software architect at a desk for 10+ hours, my 'alignment' was non-existent. Luna Flow provided a technical framework for recovery that reduced my strain and boosted my deep-work productivity. It's the most engineered approach to wellness I've found"</p>
+                <footer class="testimonial-card__footer">
+                  <img src="images/avatar-elena.png" alt="" class="testimonial-card__avatar" width="100" height="100" />
+                  <div class="testimonial-card__meta">
+                    <p class="testimonial-card__name">Elena Vance</p>
+                    <p class="testimonial-card__location">Berlin, Germany ( Remote)</p>
+                    <img src="images/stars.svg" alt="5 stars" class="testimonial-card__stars" width="121" height="19" />
+                  </div>
+                </footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="testimonial-card__quote">"I used to think yoga was just stretching, but Luna Flow is a performance tool. The emphasis on 'Structured Flow' has fixed my posture issues and, more importantly, cleared the mental fog that usually hits by 3 PM. It's the first wellness routine that actually fits into a high-pressure creative schedule without feeling like a chore""</p>
+                <footer class="testimonial-card__footer">
+                  <img src="images/avatar-marcus.png" alt="" class="testimonial-card__avatar" width="100" height="100" />
+                  <div class="testimonial-card__meta">
+                    <p class="testimonial-card__name">Julian Chen</p>
+                    <p class="testimonial-card__location">Berlin, Germany ( Centered)</p>
+                    <img src="images/stars.svg" alt="5 stars" class="testimonial-card__stars" width="121" height="19" />
+                  </div>
+                </footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="testimonial-card__quote">"I appreciate the logic behind the Luna Flow sequences. It's not just random movement; it's an engineered approach to mobility. Since starting, my recovery metrics (HRV) have improved by 15%, and my running form feels significantly more fluid. It's rare to find a program that balances technical precision with genuine relaxation"</p>
+                <footer class="testimonial-card__footer">
+                  <img src="images/avatar-sarah.png" alt="" class="testimonial-card__avatar" width="100" height="100" />
+                  <div class="testimonial-card__meta">
+                    <p class="testimonial-card__name">Julian Chen</p>
+                    <p class="testimonial-card__location">Berlin, Germany ( Centered)</p>
+                    <img src="images/stars.svg" alt="5 stars" class="testimonial-card__stars" width="121" height="19" />
+                  </div>
+                </footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="testimonial-card__quote">"I appreciate the logic behind the Luna Flow sequences. It's not just random movement; it's an engineered approach to mobility. Since starting, my recovery metrics (HRV) have improved by 15%, and my running form feels significantly more fluid. It's rare to find a program that balances technical precision with genuine relaxation"</p>
+                <footer class="testimonial-card__footer">
+                  <img src="images/avatar-brody.png" alt="" class="testimonial-card__avatar" width="100" height="100" />
+                  <div class="testimonial-card__meta">
+                    <p class="testimonial-card__name">brody</p>
+                    <p class="testimonial-card__location">Berlin ( Centered)</p>
+                    <img src="images/stars.svg" alt="5 stars" class="testimonial-card__stars" width="121" height="19" />
+                  </div>
+                </footer>
+              </article>
+            </div>
+            <div class="testimonials__group" id="testimonials-group-b" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reach out + Contact (Figma Group 32 @ x:68 y:4090, form @ x:738, SEND @ y:4766) -->
+    <section class="section section--reach" id="contact">
+      <div class="reach">
+        <div class="reach__media">
+          <img src="images/reach-out.png" alt="Studio interior" class="reach__image" width="572" height="720" />
+        </div>
+        <div class="reach__aside">
+          <div class="reach__intro">
+            <h2 class="section__title section__title--brown section__title--caps">Reach out</h2>
+            <p class="reach__text">
+              Whether you have a question about our flows, are interested in our multi-week programs, or simply want to find your rhythm, we are here to connect. Our small team typically responds within 24 hours
+            </p>
+          </div>
+
+          <form class="contact-form" action="#" method="post">
+            <div class="contact-form__fields">
+              <label class="contact-form__label" for="email">Email (required)</label>
+              <input type="email" id="email" name="email" class="contact-form__input" required />
+
+              <label class="contact-form__label" for="message">Message  (required)</label>
+              <textarea id="message" name="message" class="contact-form__textarea" rows="1" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--brown btn--send">SEND</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__col footer__col--contact">
+          <h3 class="footer__heading">Contact us</h3>
+          <a href="mailto:luna@flow.com" class="footer__email">luna@flow.com</a>
+          <div class="footer__call">
+            <a href="tel:" class="footer__call-link">Call us</a>
+          </div>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link">Facebook</a>
+            <a href="#" class="footer__social-link footer__social-link--arrow" aria-label="Facebook external">
+              <img src="images/arrow-top.svg" alt="" width="34" height="34" />
+            </a>
+            <a href="#" class="footer__social-link">Instagram</a>
+            <a href="#" class="footer__social-link footer__social-link--arrow" aria-label="Instagram external">
+              <img src="images/arrow-top.svg" alt="" width="34" height="34" />
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col footer__col--newsletter">
+          <h3 class="footer__heading">Grow with Us</h3>
+          <form class="newsletter" action="#" method="post">
+            <div class="newsletter__field">
+              <input type="email" placeholder="youremail@gmail.com" class="newsletter__input" aria-label="Email for newsletter" />
+              <button type="submit" class="newsletter__submit">submit</button>
+            </div>
+          </form>
+          <nav class="footer__links" aria-label="Footer links">
+            <a href="#contact">Contact</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms &amp; Conditions</a>
+            <a href="#">Support</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="footer__copyright">
+        <img src="images/copyright-icon.svg" alt="" width="24" height="24" />
+        <span>lunaflow.com | all right reserved</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
